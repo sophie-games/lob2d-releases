@@ -1,0 +1,1 @@
+OTA release bundles for Lines of Battle. Solo assets, no editar a mano.
